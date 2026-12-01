@@ -1,0 +1,65 @@
+/*Centering content*/
+body {
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 24px;
+  margin-bottom: 40px;
+}
+
+/*Changing color of main heading*/
+h1 {
+  color: #d1a381;
+}
+
+/*shared styles for all accomplishment Div*/
+.accomp1 {
+  background-color: #fee6d0;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/*shared styles for the second accomplishment Div*/
+.accomp2 {
+  background-color: #e1f5eb;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/*shared styles for the third accomplishment Div*/
+.accomp3 {
+  background-color: #dff5f7;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/*Changing typeface of paras*/
+p {
+  font-family: sans-serif;
+}
+
+/*Changing color of para text to salmon*/
+#salmonText {
+  color: salmon;
+}
+
+/*Changing color of para text to peachpuff*/
+#peachpuffText {
+  color: peachpuff;
+}
+
+/*accomplishment Div*/
+.accomp4 {
+  background-color: #fffed1;
+  padding: 20px;
+  border-radius: 12px;
+
+}
+/*different background accomplishment colors*/
+.whiteHeading {
+  color: white;
+  font-family: Helvetica;
+}
+/*Making header image fit full width*/
+#myHeader {
+  width: 100%;
+}
